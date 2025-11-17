@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "title": "Nhà giả kim",
+    "author": "Paulo Coelho",
+    "assetPath": "assets/books/book1.txt",
+    "coverUrl": ""
+  },
+  {
+    "id": 2,
+    "title": "Dế mèn phiêu lưu ký",
+    "author": "Tô Hoài",
+    "assetPath": "assets/books/book2.txt",
+    "coverUrl": ""
+  }
+]
